@@ -1,64 +1,31 @@
 ---
-layout: archive
-title: "CV"
-permalink: /cv/
+layout: single
+title: "Curriculum Vitae"
 author_profile: true
-redirect_from:
-  - /resume
+permalink: /cv/
 ---
 
-{% include base_path %}
+## Education
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+**March 2026 – Present**
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+### M.S. in School of Computing
+**KAIST** · Advanced Machine Intelligence Lab (AMI Lab)
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+### B.S. in School of Computing
+**KAIST** · Double major in Mathematical Sciences
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+<!-- Add B.S. dates after confirmation. -->
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+## Research interests
+
+Computer Vision; Multimodal AI; learning and reasoning across audio, vision, and language; human-centric AI; assistive technology.
+
+## Publications & manuscripts
+
+[See publications and manuscripts]({{ "/publications/" | relative_url }})
+
+## Contact
+
+[fairykhy02@kaist.ac.kr](mailto:fairykhy02@kaist.ac.kr)
+[GitHub](https://github.com/fairykhy) · [LinkedIn](https://www.linkedin.com/in/hyeyeon-kim-a464ab371/)

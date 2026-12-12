@@ -23,3 +23,39 @@
 <meta name="theme-color" content="var(--global-bg-color)"/>
 
 <!-- end custom head snippets -->
+
+<!-- Keep the original portrait; display a square crop in the template sidebar. -->
+<style>
+.author__avatar img { aspect-ratio: 1 / 1; object-fit: cover; object-position: center 35%; border-radius: 0; }
+</style>
+
+<style>
+.publication-with-thumbnail { display: flex; align-items: center; gap: 1.25em; margin-bottom: 2em; }
+.publication-thumbnail { flex: 0 0 145px; margin: 0; }
+.publication-thumbnail img { display: block; width: 145px; height: 160px; object-fit: contain; border: 1px solid var(--global-border-color); background: #fff; }
+.publication-text { min-width: 0; flex: 1; }
+.publication-text .archive__item-title { margin-top: .5em; }
+@media (max-width: 600px) {
+ .publication-with-thumbnail { gap: .8em; }
+ .publication-thumbnail { flex-basis: 90px; }
+ .publication-thumbnail img { width: 90px; height: 110px; }
+}
+</style>
+
+<style>
+.publication-thumbnail img[src$="/korean_slt.png"] { height: 145px; object-fit: cover; object-position: left center; }
+@media (max-width: 600px) { .publication-thumbnail img[src$="/korean_slt.png"] { height: 90px; } }
+</style>
+
+<style>
+.about-publications { list-style: none; padding-left: 0; }
+.about-publications > li { display: flex; align-items: center; gap: 1em; margin-bottom: 1.25em; }
+.about-publication-thumbnail { flex: 0 0 80px; }
+.about-publication-thumbnail img { display: block; width: 80px; height: 80px; object-fit: contain; border: 1px solid var(--global-border-color); background: #fff; }
+.about-publication-thumbnail img[src$="/korean_slt.png"] { object-fit: cover; object-position: left center; }
+.about-publication-text { flex: 1; min-width: 0; }
+@media (max-width: 600px) {
+ .about-publication-thumbnail { flex-basis: 64px; }
+ .about-publication-thumbnail img { width: 64px; height: 64px; }
+}
+</style>
